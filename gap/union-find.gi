@@ -8,9 +8,6 @@
 ##  to the COPYRIGHT.md and LICENSE files for details.
 ##
 
-#! @Chapter Union-Find
-#! @Section Implementation
-
 DeclareRepresentation("IsPartitionDSRep", IsComponentObjectRep,[]);
 UF := rec();
 UF.DefaultType := NewType(PartitionDSFamily, IsPartitionDSRep and IsPartitionDS and IsMutable);

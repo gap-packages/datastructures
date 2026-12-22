@@ -22,7 +22,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "markus.pfeiffer@st-andrews.ac.uk",
-    WWWHome       := "http://www.morphism.de/~markusp",
+    WWWHome       := "https://markusp.morphism.de/",
     PostalAddress := Concatenation(
                        "School of Computer Science\n",
                        "University of St Andrews\n",
@@ -54,7 +54,7 @@ Persons := [
     FirstNames    := "Christopher",
     IsAuthor      := true,
     IsMaintainer  := true,
-    WWWHome       := "http://caj.host.cs.st-andrews.ac.uk/",
+    WWWHome       := "https://heather.cafe/",
     Email         := "caj21@st-andrews.ac.uk",
     PostalAddress := Concatenation(
                        "School of Computer Science\n",
@@ -70,7 +70,7 @@ Persons := [
     FirstNames    := "Steve",
     IsAuthor      := true,
     IsMaintainer  := true,
-    WWWHome       := "http://sl4.host.cs.st-andrews.ac.uk/",
+    WWWHome       := "https://www.st-andrews.ac.uk/computer-science/people/sl4/",
     Email         := "steve.linton@st-andrews.ac.uk",
     PostalAddress := Concatenation(
                        "School of Computer Science\n",

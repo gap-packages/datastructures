@@ -24,7 +24,7 @@ extern struct DatastructuresModule HashFunctionsModule;
 // we want to hash an unordered list -- while 1+3 = 2+2,
 // HashUInt(1) + HashUInt(3) should not be equal to
 // HashUInt(2) + HashUInt(2)
-// From: http://www.concentric.net/~Ttwang/tech/inthash.htm
+// From: https://web.archive.org/web/20070307172248/http://www.concentric.net/~Ttwang/tech/inthash.htm
 static UInt ShuffleUInt(UInt key)
 {
 #ifdef SYS_IS_64_BIT

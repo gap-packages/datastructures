@@ -20,7 +20,7 @@
 #!
 #! A pairing heap is a heap datastructure with a very simple implementation in
 #! terms of &GAP; lists.
-#! <C>Push</C> and <C>Peek</C> have <M>O(1)</M> complexity, and <C>Pop</C> has an amortized
+#! <C>Push</C> and <C>Peek</C> have <M>O(1)</M> complexity, and <C>Pop</C> has an
 #! amortised O(log n), where <M>n</M> is the number of items on the heap.
 #!
 #! For a reference see <Cite Key="Fredman1986"/>.

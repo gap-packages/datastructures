@@ -23,7 +23,7 @@ before its functions become available.<P/>
 
 
 <Section>
-  <Heading>Overview over this manual</Heading>
+  <Heading>Overview of this manual</Heading>
 
   Chapter <Ref Chap="install"/> describes the installation of this package.
   The remaining chapters describe the available datastructures in this package with

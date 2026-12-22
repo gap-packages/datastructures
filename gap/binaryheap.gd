@@ -14,7 +14,7 @@
 #! @SectionLabel BinaryHeap
 #!
 #! A binary heap employs a binary tree as its underlying tree datastructure.
-#! The implemenataion of binary heaps in <Package>datastructures</Package> stores
+#! The implementation of binary heaps in <Package>datastructures</Package> stores
 #! this tree in a flat array which makes it a very good and fast default choice for
 #! general purpose use. In particular, even though other heap implementations have
 #! better theoretical runtime bounds, well-tuned binary heaps outperform them

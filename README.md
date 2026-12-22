@@ -24,7 +24,7 @@ or our slack channel #datastructures on https://gap-system.slack.com.
 
 The goal of interface declarations is to define standard interfaces for
 datastructures and decouple them from the implementations. This enables
-easy exchangability of implementations, for example for more efficient
+easy exchangeability of implementations, for example for more efficient
 implementations, or implementations more suited for parallelisation or
 sequential use.
 

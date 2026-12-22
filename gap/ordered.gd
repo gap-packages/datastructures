@@ -34,7 +34,7 @@
 # and provide some test evidence.
 #
 #!
-#! We refer to these as ordered set <E>datastructure</E> because the differ
+#! We refer to these as ordered set <E>datastructures</E> because they differ
 #! from the &GAP; notion of a set in a number of ways:
 #! <List>
 #!  <Item> They all lie in a common family <C>OrderedSetDSFamily</C>
@@ -42,7 +42,7 @@
 #!  </Item>
 #!  <Item> Equality of these structures is by identity, not equality of the represented set
 #!  </Item>
-#!  <Item> The ordering of the objects in the set does not have to be default &GAP;
+#!  <Item> The ordering of the objects in the set does not have to be the default &GAP;
 #!         ordering "less than", but is determined by the attribute <Ref Attr="LessFunction" Label="for IsOrderedSetDS"/>
 #!  </Item>
 #! </List>
@@ -140,7 +140,7 @@ DeclareOperation("AddSet", [IsOrderedSetDS and IsMutable, IsObject]);
 #! @Description
 #! Removes <A>object</A> from <A>set</A> if present, and
 #! returns the number of copies of <A>object</A> that were in <A>set</A>, that is
-#! <K>0</K> or <K>1</K>. This for consistency with multisets.
+#! <K>0</K> or <K>1</K>. This is for consistency with multisets.
 #! @Returns <K>0</K> or <K>1</K>
 #! @Arguments set, object
 DeclareOperation("RemoveSet", [IsOrderedSetDS and IsMutable, IsObject]);

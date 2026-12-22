@@ -18,7 +18,7 @@
 
   - Add `RootsOfPartitionDS` (essentially the same as iterating over all of
     `IteratorOfRootsOfPartitionDS` and storing the result in a list, but faster)
-  - Make `PartitionDS` more convenient to use by allowing to omit the filter argument
+  - Make `PartitionDS` more convenient to use by allowing one to omit the filter argument
   - Remove redundant code from `union-find.gi`
   - Fix printing of `PartitionDSFamily`
 

@@ -1,6 +1,6 @@
 # Copyright and authors
 
-The principle authors and copyright holders of the datastructures
+The principal authors and copyright holders of the datastructures
 package, elsewhere in this package referred to as "the datastructures
 team", are, in alphabetical order:
 

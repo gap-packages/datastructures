@@ -24,7 +24,7 @@
 #! performance problems.
 #!
 #! <Package>datastructures</Package> does not guarantee consistency of hash
-#! values across release or &GAP; sessions.
+#! values across releases or &GAP; sessions.
 
 #! @Section Hash Functions for Basic Types
 

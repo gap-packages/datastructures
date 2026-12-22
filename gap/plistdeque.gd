@@ -12,7 +12,7 @@
 #! @Section Deques implemented using plain lists
 #!
 #! <Package>datastructures</Package> implements deques
-#! using a circular buffer stored in a &GAP; a plain list,
+#! using a circular buffer stored in a &GAP; plain list,
 #! wrapped in a positional object (<Ref Sect="Positional Objects" BookName="ref"/>).
 #!
 #! The five positions in such a deque <C>Q</C> have the following purpose
@@ -76,13 +76,13 @@ DeclareGlobalFunction("PlistDequePopFront");
 #! @Returns object or fail
 DeclareGlobalFunction("PlistDequePopBack");
 #! @Description
-#! Returns the object at the front <A>deque</A> without removing it.
+#! Returns the object at the front of <A>deque</A> without removing it.
 #! If <A>deque</A> is empty, returns <K>fail</K>.
 #! @Arguments deque
 #! @Returns object or fail
 DeclareGlobalFunction("PlistDequePeekFront");
 #! @Description
-#! Returns the object at the back <A>deque</A> without removing it.
+#! Returns the object at the back of <A>deque</A> without removing it.
 #! If <A>deque</A> is empty, returns <K>fail</K>.
 #! @Arguments deque
 #! @Returns object or fail
